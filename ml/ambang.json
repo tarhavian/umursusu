@@ -1,0 +1,11 @@
+{
+  "PH_BASI": 6.22,
+  "MQ_BASI": 110,
+  "PH_MENURUN": 6.58,
+  "MQ_MENURUN": 50,
+  "kompensasi_ph_per_C": 0.011,
+  "basis_mq_jam": [
+    0.5,
+    1.5
+  ]
+}
